@@ -23,12 +23,18 @@ public abstract class myAbstractBattleShip extends myAbstactSpaceShip {
     }
 
     protected int getWeaponsMaintenanceCost() {
-    int sum = 0;
-    for (Weapon weapon : this.weapons) {
-        sum += weapon.getAnnualMaintenanceCost();
-    }
+        int sum = 0;
+        for (Weapon weapon : this.weapons) {
+            sum += weapon.getAnnualMaintenanceCost();
+        }
     return sum;
-}
+    }
+
+    @Override
+    public  String toString(){
+        return  super.toString() + "\n\t" + "WeaponArray=" + this.getWeapon().toString();
+
+    }
 
 
     
